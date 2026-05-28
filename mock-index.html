@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mock Test Page</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      color: #222;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 64px auto;
+      padding: 32px;
+      background: #ffffff;
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    }
+
+    h1 {
+      margin-top: 0;
+      font-size: 32px;
+    }
+
+    p {
+      line-height: 1.6;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: #e8f0fe;
+      color: #1a73e8;
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    button {
+      margin-top: 16px;
+      padding: 10px 16px;
+      border: 0;
+      border-radius: 10px;
+      background: #222;
+      color: #fff;
+      cursor: pointer;
+    }
+
+    button:hover {
+      opacity: 0.9;
+    }
+
+    footer {
+      margin-top: 32px;
+      font-size: 13px;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <span class="badge">Mock file</span>
+    <h1>Тестовая HTML-страница для репозитория</h1>
+    <p>
+      Это простой моковый файл, который можно добавить в GitHub-репозиторий,
+      чтобы проверить commit, push, pull request или деплой.
+    </p>
+    <p id="status">Статус: страница загружена.</p>
+    <button onclick="updateStatus()">Проверить JavaScript</button>
+
+    <footer>
+      Файл создан для теста. Его можно назвать <code>index.html</code>
+      или положить в любую папку проекта.
+    </footer>
+  </main>
+
+  <script>
+    function updateStatus() {
+      const status = document.getElementById('status');
+      const now = new Date().toLocaleString('ru-RU');
+      status.textContent = `Статус: JavaScript работает. Проверено: ${now}`;
+    }
+  </script>
+</body>
+</html>
